@@ -1,0 +1,15 @@
+.local/
+results/
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+.DS_Store
+.env
+.env.*
+.databrickscfg
+*.pem
+*.key
+*.p12
+*.log
+*.gguf
